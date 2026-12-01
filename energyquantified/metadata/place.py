@@ -79,6 +79,10 @@ class PlaceType(enum.Enum):
     CONSUMER = ("consumer",)
     #: A power producer (power plant)
     PRODUCER = ("producer",)
+    #: Energy storage system (like a battery)
+    ENERGY_STORAGE = ("energy-storage",)
+    #: A interconnector cable (power line)
+    INTERCONNECTOR = ("interconnector",)
     #: A river location
     RIVER = ("river",)
     #: A weather station
