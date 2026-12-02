@@ -22,10 +22,9 @@ from .__version__ import (
 
 
 # The client implementation
-from .base import EnergyQuantified, RealtoConnection
+from .base import EnergyQuantified
 
 
 __all__ = [
     "EnergyQuantified",
-    "RealtoConnection",
 ]

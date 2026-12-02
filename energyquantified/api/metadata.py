@@ -241,12 +241,3 @@ class MetadataAPI(_MetadataAPI):
 
         # Invoke load
         return _load()
-
-
-class RealtoMetadataAPI(_MetadataAPI):
-    """
-    The metadata API for Realto users. Has only the curves() method enabled.
-    """
-
-    def __init__(self, *args, **kwargs):
-        super().__init__(*args, **kwargs)
