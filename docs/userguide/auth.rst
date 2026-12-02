@@ -44,8 +44,6 @@ read the file or if the file is empty.
 Once you've authenticated, move on to the next step on how to
 :doc:`discover data <../userguide/metadata>`.
 
------
-
 Proxies
 ----------------------
 
@@ -68,7 +66,6 @@ Since the ``requests`` library is used internally in
 the `proxies section <https://requests.readthedocs.io/en/latest/user/advanced/#proxies>`_
 in their documentation.
 
------
 
 Get user details
 ----------------

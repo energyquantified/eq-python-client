@@ -13,9 +13,6 @@ happens through the :py:class:`energyquantified.EnergyQuantified` class:
 The main client
 ---------------
 
-The top-level client for interacting with the Energy Quantified API is
-the :py:class:`energyquantified.EnergyQuantified` class.
-
 .. autoclass:: energyquantified.EnergyQuantified
    :inherited-members:
 
