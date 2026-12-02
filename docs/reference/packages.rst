@@ -12,11 +12,6 @@ The top-level package with the main class:
    class. Use this class to initialize the client with an API key and
    to access API operations.
 
-There is also additional class available here:
-
- * :py:class:`RealtoConnection <energyquantified.RealtoConnection>`: An
-   alternative client class for Realto users. Use this class to connect
-   to the API via a Realto subscription.
 
 ``energyquantified.data``
 -------------------------

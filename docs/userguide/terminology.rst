@@ -57,7 +57,7 @@ Access levels for a subscription.
 - ``BLOCKED`` – No access
 - ``TRIAL`` – Access is granted during a trial period
 - ``PAYING`` – Access is provided through a paid subscription
-- ``REALTO`` – Access is provided with a www.realto.io subscription
+- ``REALTO`` – Access is provided with a realto.io subscription (deprecated)
 - ``INTERNAL`` – Access is provided through partner agreements
 - ``FREE`` – Access is available at no cost
 - ``NONE`` – Missing access information
