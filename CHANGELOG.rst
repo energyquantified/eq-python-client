@@ -2,12 +2,12 @@ Changelog
 =========
 
 
-dev
----
+0.19.1
+------
 
 **Improvements**
 
-- Add `PlaceType.INTERCONNECTOR` and `PlaceType.ENERGY_STORAGE`
+- Add ``PlaceType.INTERCONNECTOR`` and ``PlaceType.ENERGY_STORAGE``
 
 
 0.19
