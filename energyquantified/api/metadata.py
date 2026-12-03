@@ -7,9 +7,11 @@ from ..utils import Page, dict_to_str
 from .base import BaseAPI
 
 
-class _MetadataAPI(BaseAPI):
+class MetadataAPI(BaseAPI):
     """
-    Common metadata API operations.
+    Operations for curve search and place lookups. It also includes
+    operations for listing attributes on
+    :py:class:`energyquantified.metadata.Curve` objects.
     """
 
     def __init__(self, *args, **kwargs):
@@ -111,17 +113,6 @@ class _MetadataAPI(BaseAPI):
 
         # Invoke load
         return _load()
-
-
-class MetadataAPI(_MetadataAPI):
-    """
-    Operations for curve search and place lookups. It also includes
-    operations for listing attributes on
-    :py:class:`energyquantified.metadata.Curve` objects.
-    """
-
-    def __init__(self, *args, **kwargs):
-        super().__init__(*args, **kwargs)
 
     def curve(self, name):
         """
