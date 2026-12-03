@@ -69,7 +69,7 @@ class SubscriptionAccess(enum.Enum):
     TRIAL = "TRIAL"
     #: Access is provided through a paid subscription
     PAYING = "PAYING"
-    #: Access is provided with a www.realto.io subscription
+    #: Access is provided with a realto.io subscription (deprecated)
     REALTO = "REALTO"
     #: Access is provided through partner agreements
     INTERNAL = "INTERNAL"

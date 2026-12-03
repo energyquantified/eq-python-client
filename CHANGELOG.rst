@@ -2,6 +2,16 @@ Changelog
 =========
 
 
+dev
+---
+
+**Breaking changes**
+
+- Remove the ``RealtoConnection`` class and all of its documentation since
+  Realto is defunct. This change is not expected to affect any users of
+  the Python client, but is marked a breaking change because of the removal.
+
+
 0.19.1
 ------
 

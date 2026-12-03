@@ -1,6 +1,6 @@
 from .events import EventsAPI
 from .instances import InstancesAPI
-from .metadata import MetadataAPI, RealtoMetadataAPI
+from .metadata import MetadataAPI
 from .ohlc import OhlcAPI
 from .period_instances import PeriodInstancesAPI
 from .periods import PeriodsAPI
@@ -18,7 +18,6 @@ __all__ = [
     "PeriodInstancesAPI",
     "PeriodsAPI",
     "PpaAPI",
-    "RealtoMetadataAPI",
     "SrmcAPI",
     "TimeseriesAPI",
     "TradesAPI",

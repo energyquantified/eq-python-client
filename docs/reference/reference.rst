@@ -13,16 +13,7 @@ happens through the :py:class:`energyquantified.EnergyQuantified` class:
 The main client
 ---------------
 
-The default client
-^^^^^^^^^^^^^^^^^^
-
 .. autoclass:: energyquantified.EnergyQuantified
-   :inherited-members:
-
-The Realto client
-^^^^^^^^^^^^^^^^^^
-
-.. autoclass:: energyquantified.RealtoConnection
    :inherited-members:
 
 
