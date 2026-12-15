@@ -9,6 +9,7 @@ from ..metadata import (
     ContinuousContract,
     ContractPeriod,
     Curve,
+    CurveDescription,
     CurveType,
     DataType,
     Instance,
@@ -67,6 +68,13 @@ def parse_curve(json):
     if subscription:
         subscription = parse_subscription(subscription)
 
+    description = json.get("description")
+    if description:
+        description = CurveDescription(
+            source=description.get("source"),
+            notes=description.get("notes")
+        )
+
     return Curve(
         name,
         curve_type=curve_type,
@@ -83,6 +91,7 @@ def parse_curve(json):
         source=source,
         commodity=commodity,
         subscription=subscription,
+        description=description
     )
 
 

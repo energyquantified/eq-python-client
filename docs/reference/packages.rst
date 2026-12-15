@@ -99,7 +99,9 @@ are quite many classes in ``energyquantified.metadata``:
    :py:class:`CurveType <energyquantified.metadata.CurveType>` to define its
    storage types (time series, instance, period-based, OHLC, PPA) and
    :py:class:`DataType <energyquantified.metadata.DataType>` for its data type
-   (forecast, normal, actual, etc.)
+   (forecast, normal, actual, etc.). Curves may have a
+   :py:class:`CurveDescription <energyquantified.metadata.CurveDescription>`
+   providing additional information on the data source and notes.
 
  * :py:class:`Instance <energyquantified.metadata.Instance>`: The identifier of
    any instance (forecasts, mostly).

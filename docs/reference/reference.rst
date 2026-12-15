@@ -261,6 +261,11 @@ Metadata
 
 ------
 
+.. autoclass:: energyquantified.metadata.CurveDescription
+   :inherited-members:
+
+------
+
 .. autoclass:: energyquantified.metadata.CurveType
    :inherited-members:
 
