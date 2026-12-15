@@ -14,7 +14,7 @@ class Curve:
                  area=None, area_sink=None, place=None,
                  resolution=None, frequency=None, timezone=None,
                  categories=None, unit=None, denominator=None, data_type=None,
-                 source=None, commodity=None, subscription=None):
+                 source=None, commodity=None, subscription=None, description=None):
         #: The curve name is the identifier.
         self.name = name
         #: Curve type (the type of data this curve refers to).
@@ -59,6 +59,8 @@ class Curve:
         self.commodity = commodity
         #: The subscription for this curve, see :py:class:`Subscription`.
         self.subscription = subscription
+        #: The description of the curve, see :py:class:`CurveDescription`.
+        self.description = description
 
     @property
     def resolution(self):
