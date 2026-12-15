@@ -11,6 +11,11 @@ dev
   Realto is defunct. This change is not expected to affect any users of
   the Python client, but is marked a breaking change because of the removal.
 
+**Improvements**
+
+- Add ``CurveDescription`` metadata class for providing additional information
+  on the data source and notes for curves.
+
 
 0.19.1
 ------
